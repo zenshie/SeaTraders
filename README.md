@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  ![Godot](https://img.shields.io/badge/Godot-4.3%2B-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-  ![GDScript](https://img.shields.io/badge/Language-GDScript-478CBF?style=for-the-badge)
-  ![Status](https://img.shields.io/badge/Status-Playable%20%7C%20In%20Development-orange?style=for-the-badge)
+  (https://img.shields.io/badge/Godot-4.3%2B-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+  (https://img.shields.io/badge/Language-GDScript-478CBF?style=for-the-badge)
+  (https://img.shields.io/badge/Status-Playable%20%7C%20In%20Development-orange?style=for-the-badge)
 </p>
 
 ---
