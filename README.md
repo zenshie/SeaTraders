@@ -79,7 +79,7 @@ Encounter enemy ships and choose how to respond during naval encounters.
 
 Travel between ports while monitoring sea conditions, cargo, and voyage progress.
 
-![Automatic Voyage](screenshots/automatic-voyage.png)
+![Automatic Voyage](screenshots/auto-voyage.png)
 
 ---
 
